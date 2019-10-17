@@ -17,6 +17,8 @@ This is the basic TFT hack together with my "vanilla" configuration
 
 https://github.com/inib/Marlin/tree/2.0.x-SapphirePro-3.5TFT-Py3.7
 
+**not necessary anymore - new marlin update fixed this**
+
 With the change to PlatformIO 4, it also runs with Python 3. Depending on your setup of VS Code and also if you actually have/had a previous version of the Python interpreter installed. PlatformIo might have configured itself for Python3 or Python2 or to your local environment.
 
 The last encryption step of the build-procedure includes a Python script, that only works with Python2 (due to Python 3 handling single Strings not as Byte).
